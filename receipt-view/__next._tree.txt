@@ -12,4 +12,4 @@
 :HL["/plush-linen/_next/static/media/InstrumentSerif_Regular-s.p.1sam8bhx61h9z.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"receipt-view","h":96,"c":"$Q2"}]]
-0:{"b":"w5I3kBlcjwIScKcibyrMO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ezqrrW9sNAfCF4IakKfI7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
